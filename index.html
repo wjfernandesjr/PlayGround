@@ -1,0 +1,19 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Elifoot 98 Web</title><link rel="stylesheet" href="styles.css"></head><body>
+<div class="crt"></div><div class="app">
+<header><div class="brand"><span class="ball">⚽</span><div><b>ELIFOOT</b><strong>'98</strong></div></div><div class="season"><span>ÉPOCA</span><b id="season">1998/99</b></div><button id="saveBtn" class="topbtn">GUARDAR</button></header>
+<nav><button class="active" data-page="dashboard">Secretária</button><button data-page="team">Equipa</button><button data-page="match">Jogo</button><button data-page="table">Classificação</button><button data-page="market">Mercado</button></nav>
+<main>
+<section id="dashboard" class="page active">
+<div class="welcome"><div><span class="eyebrow">TEM 6a. FEIRA, 14 AGOSTO</span><h1>Bem-vindo, treinador</h1><p>O Estádio do Mar é o seu reino. Prepare a equipa para o próximo desafio.</p></div><div class="crest">FCP</div></div>
+<div class="grid3">
+<article><h3>PRÓXIMO JOGO</h3><div class="fixture"><div><small id="homeName">FC PORTO</small><b>VS</b><small id="awayName">BENFICA</small></div><button id="goMatch" class="primary">IR AO JOGO</button></div></article>
+<article><h3>FINANCEIRO</h3><div class="stat"><span>Saldo do clube</span><b id="budget">2.450.000</b></div><div class="stat"><span>Pontos</span><b id="points">0</b></div></article>
+<article><h3>MENSAGEM DA DIREÇÃO</h3><div class="message">"A vitória é obrigatória. Os adeptos estão ansiosos por ver um futebol ofensivo."</div></article>
+</div>
+<div class="grid2"><article><h3>FORMA DA EQUIPA</h3><div id="form" class="form"></div></article><article><h3>ÚLTIMOS RESULTADOS</h3><div id="results" class="results"></div></article></div>
+</section>
+<section id="team" class="page"><div class="pagehead"><div><span class="eyebrow">PLANTEL</span><h1>Minha Equipa</h1></div><div class="kits"><span class="kit home"></span><span class="kit away"></span></div></div><div class="teamlayout"><div class="pitch" id="pitch"></div><aside><h3>PLANTEL</h3><div id="bench"></div></aside></div></section>
+<section id="match" class="page"><div class="matchscreen"><div class="scoreboard"><div><small id="mHome">FC PORTO</small><span id="mHomeScore">0</span></div><div class="matchmid"><small>CAMPEONATO</small><b id="minute">0'</b></div><div><span id="mAwayScore">0</span><small id="mAway">BENFICA</small></div></div><canvas id="field" width="760" height="430"></canvas><div class="commentary"><h3>COMENTÁRIO</h3><p id="comment">O árbitro apita para o início da partida.</p></div><button id="playMatch" class="primary wide">INICIAR JOGO</button></div></section>
+<section id="table" class="page"><div class="pagehead"><div><span class="eyebrow">ÉPOCA 1998/99</span><h1>Classificação</h1></div></div><table><thead><tr><th>Pos.</th><th>Clube</th><th>J</th><th>V</th><th>E</th><th>D</th><th>GM</th><th>GS</th><th>P</th></tr></thead><tbody id="tableBody"></tbody></table></section>
+<section id="market" class="page"><div class="pagehead"><div><span class="eyebrow">REPRESENTANTES</span><h1>Mercado de Transferências</h1></div></div><div id="marketList" class="market"></div></section>
+</main></div><div id="toast" class="toast"></div><script src="game.js"></script></body></html>
